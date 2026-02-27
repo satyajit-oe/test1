@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-wrapper">
+            <h1>Math Game</h1>
+            
+            <!-- Game Screen -->
+            <div id="gameScreen" class="screen">
+                <div class="progress">
+                    <p>Correct Answers: <span id="correctCount">0</span>/5</p>
+                    <div class="progress-bar">
+                        <div id="progressFill" class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="question-section">
+                    <h2 id="question">5 + 3 = ?</h2>
+                </div>
+
+                <div class="input-section">
+                    <input 
+                        type="number" 
+                        id="answerInput" 
+                        placeholder="Enter your answer" 
+                        autocomplete="off"
+                    >
+                    <button id="submitBtn" class="btn btn-primary">Submit</button>
+                </div>
+
+                <div id="feedback" class="feedback"></div>
+
+                <p class="hint">Press Enter to submit your answer</p>
+            </div>
+
+            <!-- Win Screen -->
+            <div id="winScreen" class="screen hidden">
+                <h2>🎉 You Won! 🎉</h2>
+                <p class="win-message">Congratulations! You answered 5 questions correctly!</p>
+                
+                <div class="mini-game">
+                    <h3>Bonus Mini Game - Color Match</h3>
+                    <p>Click the matching color pairs to complete the bonus round!</p>
+                    <div id="colorGrid" class="color-grid"></div>
+                </div>
+
+                <button id="restartBtn" class="btn btn-success">Play Again</button>
+            </div>
+
+            <!-- Game Over Screen (Mini Game Complete) -->
+            <div id="gameOverScreen" class="screen hidden">
+                <h2>🏆 Game Complete! 🏆</h2>
+                <p class="win-message">You successfully completed the mini game!</p>
+                <p class="score-text">Final Score: 10 Points</p>
+                <button id="newGameBtn" class="btn btn-success">Start New Game</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="mathgame.js"></script>
+</body>
+</html>
